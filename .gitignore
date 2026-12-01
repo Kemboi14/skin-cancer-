@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Data: HAM10000 is CC BY-NC 4.0 -- never commit images or archives
+data/
+*.zip
+
+# Training outputs / weights
+runs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Gradio
+.gradio/
+flagged/
