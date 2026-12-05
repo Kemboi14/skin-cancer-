@@ -11,6 +11,7 @@ dependencies = [
     "pandas>=2.2",
     "pillow>=10.4",
     "scikit-learn>=1.5",
+    "joblib>=1.4",
     "timm>=1.0.9",
     "torch>=2.4",
     "torchvision>=0.19",
@@ -26,6 +27,7 @@ skin-train = "skinlesion.train:main"
 skin-evaluate = "skinlesion.evaluate:main"
 skin-predict = "skinlesion.predict:main"
 skin-demo = "skinlesion.app:main"
+skin-train-rf = "skinlesion.train_rf:main"
 
 [dependency-groups]
 dev = ["pytest>=8.3", "ruff>=0.6"]
